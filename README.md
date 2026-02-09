@@ -1,16 +1,27 @@
-# React + Vite
+# Arrawetel Web Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![Netlify Status](https://api.netlify.com/api/v1/badges/your-id/deploy-status) Arrawetel adalah sebuah website landing page modern yang dirancang untuk memperkenalkan profil brand/perusahaan dengan antarmuka yang bersih dan responsif.
 
-Currently, two official plugins are available:
+## 🚀 Demo Live
+Lihat website langsung di: [https://arrawetel.netlify.app/](https://arrawetel.netlify.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Fitur Utama
+- **Desain Responsif:** Optimal untuk tampilan Mobile, Tablet, dan Desktop.
+- **Antarmuka Modern:** Menggunakan estetika desain minimalis untuk meningkatkan pengalaman pengguna.
+- **Performa Tinggi:** Dibangun sebagai situs statis yang ringan dan cepat dimuat.
+- **Navigasi Intuitif:** Memudahkan pengunjung menemukan informasi tentang layanan/produk.
 
-## React Compiler
+## 🛠️ Teknologi yang Digunakan
+- **HTML5** - Struktur konten.
+- **CSS3** - Styling (termasuk Flexbox/Grid).
+- **JavaScript** - Interaktivitas.
+- **Netlify** - Deployment dan Hosting.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📂 Struktur Folder
+```text
+├── index.html        # Halaman utama
+├── assets/
+│   ├── css/          # File stylesheet
+│   ├── js/           # File script JavaScript
+│   └── img/          # Aset gambar dan ikon
+└── README.md         # Dokumentasi proyek
